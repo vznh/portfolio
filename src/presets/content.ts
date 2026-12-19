@@ -61,12 +61,12 @@ const allSections: Section[] = [
       { date: "12 2026", title: "April Jung", category: "Passion" },
       {
         date: "12 2026",
-        title: "Test flows in live iOS, Electron, and React/Vite apps, hand off components in code, and build slides with Figma-style controls",
+        title: "Design, test, and hand off live components",
         category: "Passion",
       },
       {
         date: "11 2026",
-        title: "See nearby MTA train and bus arrivals and live route updates on your iOS Lock Screen",
+        title: "Live MTA arrivals on your Lock Screen",
         category: "Passion",
       },
       { date: "12 2026", title: "HOWOO", category: "Work" },
