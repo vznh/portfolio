@@ -58,6 +58,9 @@ const allSections: Section[] = [
     heading: "Work",
     body: [],
     records: [
+      { date: "12 2026", title: "HOWOO", category: "Work" },
+      { date: "12 2026", title: "COTE", category: "Work" },
+      { date: "12 2026", title: "American Perpetuals", category: "Work" },
       {
         date: "11 2026",
         title: "Hobbi",
