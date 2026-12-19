@@ -33,6 +33,7 @@ export interface Record {
 
 export interface Section {
   id: string;
+  hidden?: boolean;
   heading?: string;
   body: string[];
   projects?: Project[];
@@ -40,15 +41,15 @@ export interface Section {
   records?: Record[];
 }
 
-export const sections: Section[] = [
+const allSections: Section[] = [
   {
     id: "about",
     body: [
       "My name is Jason. I’m an engineer and designer based in New York City. I graduated Santa Cruz at 20, and worked previously in San Francisco, Seoul, Pennsylvania, and Santa Cruz.",
       "[Access my work.](+work)",
-      "I do engineering, [technical and fashion design](https://5f.hobin.dev) work in New York. I contribute to [open-source software](https://github.com/vznh) I often use. I used to do systems and interfacing at Apple. I started two [start-ups](+ventures) and sold one. Earlier, I studied machine learning at Carnegie Mellon, Seoul National, and Santa Cruz. Before and during university, I worked in full-stack engineering for an urban engineering start-up as one of two interns.",
+      "I do engineering, [technical and fashion design](https://5f.hobin.dev) work in New York. I contribute to [open-source software](https://github.com/vznh) I often use. Right now, I’m leading design for a new financial infrastructure named American Perpetuals. Before that, I led design, product, and platform at a quant trading start-up. Previously, I worked on systems and interfacing at Apple. Before Apple, I started two [start-ups](+ventures) and sold one. Earlier, I studied machine learning at Carnegie Mellon, Seoul National, and Santa Cruz. Before and during university, I worked in full-stack engineering for an urban engineering start-up as one of two interns.",
       "My most memorable hobby was content creation: I garnered 223,000 followers and 7,200,000 likes from thirst-trapping and computer science. I briefly ranked #479 on VALORANT and reached Exalted (#96) as a fire/death player in Wizard101. I’m #36,029 on Beli right now. I play tennis, basketball, volleyball and pickleball. I model commercial occasionally. I'm trying to get back into [anime, manga, and especially manhwa](https://anilist.co/user/vznh). I [write when I feel like it](https://venh.substack.com), and I read when I can. I'm pretty new to both though. I host events with my friends, from home cafes to DJ sets.",
-      "[Learn more about my background.](+provenance)",
+      // "[Learn more about my background.](+provenance)",
       "The best ways to reach out are through my [e-mail](mailto:jasonvinhson@gmail.com), or through my [Twitter](https://x.com/jasonvinhson). I’m least accessible through my [LinkedIn](https://linkedin.com/in/vznh). I often create for myself and friends, or contribute to open-source on [GitHub](https://github.com/vznh).",
     ],
   },
@@ -336,6 +337,7 @@ export const sections: Section[] = [
   },
   {
     id: "provenance",
+    hidden: true,
     heading: "Provenance",
 
     body: ["Over the course of 9 years, I started 102 projects, finished 52, and launched 24 of them."],
@@ -417,3 +419,5 @@ export const sections: Section[] = [
     ],
   },
 ];
+
+export const sections = allSections.filter((section) => !section.hidden);
