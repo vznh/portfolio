@@ -58,8 +58,19 @@ const allSections: Section[] = [
     heading: "Work",
     body: [],
     records: [
+      { date: "12 2026", title: "April Jung", category: "Passion" },
+      {
+        date: "12 2026",
+        title: "Test flows in live iOS, Electron, and React/Vite apps, hand off components in code, and build slides with Figma-style controls",
+        category: "Passion",
+      },
+      {
+        date: "11 2026",
+        title: "See nearby MTA train and bus arrivals and live route updates on your iOS Lock Screen",
+        category: "Passion",
+      },
       { date: "12 2026", title: "HOWOO", category: "Work" },
-      { date: "12 2026", title: "COTE", category: "Work" },
+      { date: "12 2026", title: "Undercote", category: "Work" },
       { date: "12 2026", title: "American Perpetuals", category: "Work" },
       {
         date: "11 2026",
